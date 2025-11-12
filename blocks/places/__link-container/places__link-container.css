@@ -1,6 +1,0 @@
-.places__link-container {
-  display: flex;
-  flex-direction: column;
-  justify-content: end;
-  /* grid-column: 2/3; */
-}
